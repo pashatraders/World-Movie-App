@@ -1912,5 +1912,16 @@
     "videoRightsStatus": "NOT_VERIFIED",
     "publicationStatus": "PENDING_HUMAN_REVIEW",
     "discoveredAt": "2026-11-27T12:47:15.778Z"
+  },
+  {
+    "title": "Optimus Prime: Awakening (2026)",
+    "year": 2026,
+    "releaseDate": "2026-11-27T00:00:00Z",
+    "sourceName": "Wikidata",
+    "sourceUrl": "http://www.wikidata.org/entity/Q141255909",
+    "posterStatus": "NOT_VERIFIED",
+    "videoRightsStatus": "NOT_VERIFIED",
+    "publicationStatus": "PENDING_HUMAN_REVIEW",
+    "discoveredAt": "2026-12-01T21:34:27.242Z"
   }
 ]
