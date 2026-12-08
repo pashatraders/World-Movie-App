@@ -2110,5 +2110,16 @@
     "videoRightsStatus": "NOT_VERIFIED",
     "publicationStatus": "PENDING_HUMAN_REVIEW",
     "discoveredAt": "2026-12-04T04:34:29.107Z"
+  },
+  {
+    "title": "Kaohsiung Breakout (2026)",
+    "year": 2026,
+    "releaseDate": "2026-12-04T00:00:00Z",
+    "sourceName": "Wikidata",
+    "sourceUrl": "http://www.wikidata.org/entity/Q142409635",
+    "posterStatus": "NOT_VERIFIED",
+    "videoRightsStatus": "NOT_VERIFIED",
+    "publicationStatus": "PENDING_HUMAN_REVIEW",
+    "discoveredAt": "2026-12-08T14:41:25.143Z"
   }
 ]
