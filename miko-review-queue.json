@@ -2121,5 +2121,49 @@
     "videoRightsStatus": "NOT_VERIFIED",
     "publicationStatus": "PENDING_HUMAN_REVIEW",
     "discoveredAt": "2026-12-08T14:41:25.143Z"
+  },
+  {
+    "title": "Orange-Flavoured Wedding (2026)",
+    "year": 2026,
+    "releaseDate": "2026-12-09T00:00:00Z",
+    "sourceName": "Wikidata",
+    "sourceUrl": "http://www.wikidata.org/entity/Q138464330",
+    "posterStatus": "NOT_VERIFIED",
+    "videoRightsStatus": "NOT_VERIFIED",
+    "publicationStatus": "PENDING_HUMAN_REVIEW",
+    "discoveredAt": "2026-12-09T17:00:51.213Z"
+  },
+  {
+    "title": "3 Monkeys (2026)",
+    "year": 2026,
+    "releaseDate": "2026-12-04T00:00:00Z",
+    "sourceName": "Wikidata",
+    "sourceUrl": "http://www.wikidata.org/entity/Q115596471",
+    "posterStatus": "NOT_VERIFIED",
+    "videoRightsStatus": "NOT_VERIFIED",
+    "publicationStatus": "PENDING_HUMAN_REVIEW",
+    "discoveredAt": "2026-12-09T17:00:51.213Z"
+  },
+  {
+    "title": "Above the Below (2026)",
+    "year": 2026,
+    "releaseDate": "2026-12-04T00:00:00Z",
+    "sourceName": "Wikidata",
+    "sourceUrl": "http://www.wikidata.org/entity/Q125822675",
+    "posterStatus": "NOT_VERIFIED",
+    "videoRightsStatus": "NOT_VERIFIED",
+    "publicationStatus": "PENDING_HUMAN_REVIEW",
+    "discoveredAt": "2026-12-09T17:00:51.213Z"
+  },
+  {
+    "title": "My Sister's Midori-kun (2026)",
+    "year": 2026,
+    "releaseDate": "2026-12-04T00:00:00Z",
+    "sourceName": "Wikidata",
+    "sourceUrl": "http://www.wikidata.org/entity/Q141948137",
+    "posterStatus": "NOT_VERIFIED",
+    "videoRightsStatus": "NOT_VERIFIED",
+    "publicationStatus": "PENDING_HUMAN_REVIEW",
+    "discoveredAt": "2026-12-09T17:00:51.213Z"
   }
 ]
