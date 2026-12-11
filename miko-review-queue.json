@@ -2264,5 +2264,60 @@
     "videoRightsStatus": "NOT_VERIFIED",
     "publicationStatus": "PENDING_HUMAN_REVIEW",
     "discoveredAt": "2026-12-10T18:34:57.436Z"
+  },
+  {
+    "title": "Zero A. D.: The Birth of Christ (2026)",
+    "year": 2026,
+    "releaseDate": "2026-12-11T00:00:00Z",
+    "sourceName": "Wikidata",
+    "sourceUrl": "http://www.wikidata.org/entity/Q131144618",
+    "posterStatus": "NOT_VERIFIED",
+    "videoRightsStatus": "NOT_VERIFIED",
+    "publicationStatus": "PENDING_HUMAN_REVIEW",
+    "discoveredAt": "2026-12-11T19:51:48.113Z"
+  },
+  {
+    "title": "Clarissa (2026)",
+    "year": 2026,
+    "releaseDate": "2026-12-11T00:00:00Z",
+    "sourceName": "Wikidata",
+    "sourceUrl": "http://www.wikidata.org/entity/Q138029709",
+    "posterStatus": "NOT_VERIFIED",
+    "videoRightsStatus": "NOT_VERIFIED",
+    "publicationStatus": "PENDING_HUMAN_REVIEW",
+    "discoveredAt": "2026-12-11T19:51:48.113Z"
+  },
+  {
+    "title": "The Debut (2026)",
+    "year": 2026,
+    "releaseDate": "2026-12-11T00:00:00Z",
+    "sourceName": "Wikidata",
+    "sourceUrl": "http://www.wikidata.org/entity/Q133885802",
+    "posterStatus": "NOT_VERIFIED",
+    "videoRightsStatus": "NOT_VERIFIED",
+    "publicationStatus": "PENDING_HUMAN_REVIEW",
+    "discoveredAt": "2026-12-11T19:51:48.113Z"
+  },
+  {
+    "title": "Bad Day (2026)",
+    "year": 2026,
+    "releaseDate": "2026-12-11T00:00:00Z",
+    "sourceName": "Wikidata",
+    "sourceUrl": "http://www.wikidata.org/entity/Q136410908",
+    "posterStatus": "NOT_VERIFIED",
+    "videoRightsStatus": "NOT_VERIFIED",
+    "publicationStatus": "PENDING_HUMAN_REVIEW",
+    "discoveredAt": "2026-12-11T19:51:48.113Z"
+  },
+  {
+    "title": "Ink (2026)",
+    "year": 2026,
+    "releaseDate": "2026-12-11T00:00:00Z",
+    "sourceName": "Wikidata",
+    "sourceUrl": "http://www.wikidata.org/entity/Q136391219",
+    "posterStatus": "NOT_VERIFIED",
+    "videoRightsStatus": "NOT_VERIFIED",
+    "publicationStatus": "PENDING_HUMAN_REVIEW",
+    "discoveredAt": "2026-12-11T19:51:48.113Z"
   }
 ]
