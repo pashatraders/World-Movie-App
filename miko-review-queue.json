@@ -2352,5 +2352,27 @@
     "videoRightsStatus": "NOT_VERIFIED",
     "publicationStatus": "PENDING_HUMAN_REVIEW",
     "discoveredAt": "2026-12-14T19:41:00.568Z"
+  },
+  {
+    "title": "Avengers: Doomsday (2026)",
+    "year": 2026,
+    "releaseDate": "2026-12-16T00:00:00Z",
+    "sourceName": "Wikidata",
+    "sourceUrl": "http://www.wikidata.org/entity/Q113244839",
+    "posterStatus": "NOT_VERIFIED",
+    "videoRightsStatus": "NOT_VERIFIED",
+    "publicationStatus": "PENDING_HUMAN_REVIEW",
+    "discoveredAt": "2026-12-16T14:37:18.154Z"
+  },
+  {
+    "title": "Tummy Tom 3: Look Who's Visiting Tummy Tom (2026)",
+    "year": 2026,
+    "releaseDate": "2026-12-16T00:00:00Z",
+    "sourceName": "Wikidata",
+    "sourceUrl": "http://www.wikidata.org/entity/Q142552400",
+    "posterStatus": "NOT_VERIFIED",
+    "videoRightsStatus": "NOT_VERIFIED",
+    "publicationStatus": "PENDING_HUMAN_REVIEW",
+    "discoveredAt": "2026-12-16T14:37:18.155Z"
   }
 ]
