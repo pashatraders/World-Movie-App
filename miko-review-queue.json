@@ -2374,5 +2374,38 @@
     "videoRightsStatus": "NOT_VERIFIED",
     "publicationStatus": "PENDING_HUMAN_REVIEW",
     "discoveredAt": "2026-12-16T14:37:18.155Z"
+  },
+  {
+    "title": "Dune: Part Three (2026)",
+    "year": 2026,
+    "releaseDate": "2026-12-17T00:00:00Z",
+    "sourceName": "Wikidata",
+    "sourceUrl": "http://www.wikidata.org/entity/Q124714245",
+    "posterStatus": "NOT_VERIFIED",
+    "videoRightsStatus": "NOT_VERIFIED",
+    "publicationStatus": "PENDING_HUMAN_REVIEW",
+    "discoveredAt": "2026-12-17T10:08:20.020Z"
+  },
+  {
+    "title": "We Are the Orchestra (2026)",
+    "year": 2026,
+    "releaseDate": "2026-12-17T00:00:00Z",
+    "sourceName": "Wikidata",
+    "sourceUrl": "http://www.wikidata.org/entity/Q140482918",
+    "posterStatus": "NOT_VERIFIED",
+    "videoRightsStatus": "NOT_VERIFIED",
+    "publicationStatus": "PENDING_HUMAN_REVIEW",
+    "discoveredAt": "2026-12-17T10:08:20.020Z"
+  },
+  {
+    "title": "Racing Johnny (2026)",
+    "year": 2026,
+    "releaseDate": "2026-12-17T00:00:00Z",
+    "sourceName": "Wikidata",
+    "sourceUrl": "http://www.wikidata.org/entity/Q139647900",
+    "posterStatus": "NOT_VERIFIED",
+    "videoRightsStatus": "NOT_VERIFIED",
+    "publicationStatus": "PENDING_HUMAN_REVIEW",
+    "discoveredAt": "2026-12-17T10:08:20.020Z"
   }
 ]
